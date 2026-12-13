@@ -119,6 +119,9 @@ These are calculated clock values for the intended RCC configuration, not measur
 ### 8.1 RCC Driver
 
 The RCC driver configures the system clock, dedicated PLLI2S clock, I2S kernel clock source and peripheral clock gating.
+The Bare-Metal driver used.
+-   [RCC.c](https://github.com/HariHaranio/STM32F412xG_bare_mate_Drivers/blob/main/Src/RCC_Driver.c)
+-   [RCC.h](https://github.com/HariHaranio/STM32F412xG_bare_mate_Drivers/blob/main/Inc/RCC_Driver.h)
 
   ---------------------------------------------------------------------------------------------------------
   Function                            Purpose
