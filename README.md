@@ -119,9 +119,10 @@ These are calculated clock values for the intended RCC configuration, not measur
 ### 8.1 RCC Driver
 
 The RCC driver configures the system clock, dedicated PLLI2S clock, I2S kernel clock source and peripheral clock gating.
+
 The Bare-Metal driver used.
--   [RCC.c](https://github.com/HariHaranio/STM32F412xG_bare_mate_Drivers/blob/main/Src/RCC_Driver.c)
--   [RCC.h](https://github.com/HariHaranio/STM32F412xG_bare_mate_Drivers/blob/main/Inc/RCC_Driver.h)
+-   [RCC_Driver.c](https://github.com/HariHaranio/STM32F412xG_bare_mate_Drivers/blob/main/Src/RCC_Driver.c)
+-   [RCC_Driver.h](https://github.com/HariHaranio/STM32F412xG_bare_mate_Drivers/blob/main/Inc/RCC_Driver.h)
 
   ---------------------------------------------------------------------------------------------------------
   Function                            Purpose
@@ -138,6 +139,10 @@ The Bare-Metal driver used.
 ### 8.2 I2S Driver
 
 Files: `I2S_Driver.h` and `I2S_Driver.c`.
+
+The Bare-Metal driver used.
+- [I2S_Driver.h](https://github.com/HariHaranio/STM32F412xG_bare_mate_Drivers/blob/main/Inc/I2S_Driver.h)
+- [I2S_Driver.c](https://github.com/HariHaranio/STM32F412xG_bare_mate_Drivers/blob/main/Src/I2S_Driver.c)
 
 The driver provides register-level peripheral configuration, GPIO alternate-function configuration, enable/disable operations and polling-based data transmission and reception. Its instance selection covers I2S1 through I2S5; this application uses I2S2 only.
 
